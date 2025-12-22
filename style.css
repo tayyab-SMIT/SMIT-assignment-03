@@ -12,6 +12,11 @@ body {
     justify-content: space-between;
     height: 5em;
 } 
+.humburger {
+ color:whitesmoke;
+  display: none; 
+  
+}
 
  .logo {
     color: orange;
@@ -151,4 +156,16 @@ body {
   max-width:600px;
   color:#bdbdbd;
   line-height:1.6;
+}
+@media (max-width: 530px) {
+
+  .nav-links {
+    display: none;   
+    
+  }
+  .humburger {
+    display: block; 
+     
+  }
+
 }
